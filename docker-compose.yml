@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  spark-notebook:
+    build: .
+    container_name: social-media-spark
+    volumes:
+      - .:/app
+    ports:
+      - "4040:4040"
